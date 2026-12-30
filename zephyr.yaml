@@ -58,7 +58,7 @@ samples:
     name: "Kenning TFLite Micro"
     path: "kenning-zephyr-runtime/demo_app/"
     workspace: "kenning-zephyr-workspace"
-    extra_args: "-DEXTRA_CONF_FILE=tflite.conf"
+    extra_args: "-DEXTRA_CONF_FILE=litert.conf"
   kenning-zephyr-runtime-iree:
     name: "Kenning IREE"
     path: "kenning-zephyr-runtime/demo_app/"
